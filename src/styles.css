@@ -1,0 +1,112 @@
+:root {
+    --bg: #fff;
+    --ui: rgb(232, 232, 232);
+    --username-txt: #030000;
+    --shadow-color: rgba(0, 0, 0, 0.467);
+    --username-bg: #837f7f;
+    --username-bg2: #fff;
+    --button-bg: #fff;
+    --button-bg2: #a1a1a1;
+    --color-btn-copy: #000000;
+    --button-border: rgb(40, 40, 40);
+    --header: rgb(0, 2, 126);
+    --ui: rgb(0, 115, 255);
+    --ui2: rgb(0, 26, 81);
+}
+
+.darkmode {
+    --bg: #111111;
+    --ui: rgb(0, 87, 193);
+    --ui2: rgb(0, 17, 54);
+    --username-txt: #fafafa;
+    --shadow-color: rgba(251, 251, 251, 0.467);
+    --username-bg: #323131;
+    --username-bg2: #000000;
+    --button-bg: #000000;
+    --button-bg2: #1b1b1b;
+    --color-btn-copy: #fff;
+    --button-border: rgb(85, 85, 85);
+    --header: rgb(0, 4, 255);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: var(--bg);
+}
+
+.container {
+    background: linear-gradient(180deg, var(--ui), var(--ui2));
+    padding: 20px;
+    border-radius: 7px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.container h1 {
+    background-color: var(--header);
+    color: white;
+    width: 100%;
+    padding: 5px 10px;
+    border-radius: 7px;
+    margin-bottom: 5px;
+}
+
+.username {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    background: var(--username-bg);
+    padding: 10px;
+    border-radius: 7px;
+    box-shadow: 0 0px 10px var(--shadow-color);
+    color: var(--username-txt);
+    width: 100%;
+}
+
+.username p {
+    margin: 10px 0;
+    padding: 10px;
+    background-color: var(--username-bg2);
+    border-radius: 7px;
+}
+
+.username button {
+    padding: 10px 20px;
+    border-radius: 7px;
+    background: linear-gradient(180deg, var(--button-bg), var(--button-bg2));
+    border: 2.5px solid var(--button-border);
+    cursor: pointer;
+    color: var(--color-btn-copy);
+}
+
+
+.username button:hover {
+    background: linear-gradient(180deg, var(--button-bg2), var(--button-bg));
+}
+
+#btn {
+    padding: 10px 20px;
+    border-radius: 7px;
+    background: linear-gradient(180deg, #fff, blue 24%, rgb(0, 0, 113));
+    color: #fff;
+    cursor: pointer;
+    border: 2px solid rgb(0, 0, 102);
+}
+
+#btn:hover {
+    transform: translateY(-2px);
+}
